@@ -1,0 +1,63 @@
+    <!doctype html>
+    <html lang="pt-br">
+    <head>
+      <!--
+        Página: Portfólio
+      -->
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta name="description" content="Projetos desenvolvidos com HTML, CSS e JavaScript puros.">
+      <title>Portfólio — Portfólio • Jonathan Martins</title>
+      <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+      <link rel="stylesheet" href="css/styles.css">
+    </head>
+    <body>
+      <a class="sr-only skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- Navegação -->
+<header class="site-header">
+  <div class="container header-grid">
+    <a class="brand" href="index.html" aria-label="Página inicial">Jonathan Martins</a>
+    <button id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="siteNav">
+      <span class="sr-only">Abrir/fechar menu</span>
+      ☰
+    </button>
+    <nav id="siteNav" class="nav" aria-label="Navegação principal">
+      <ul>
+        <li><a href="sobre.html">Sobre mim</a></li>
+        <li><a href="formacao.html">Formação</a></li>
+        <li><a href="portfolio.html">Portfólio</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+      <main id="conteudo" class="container flow">
+
+<section aria-labelledby="portfolio">
+  <h1 id="portfolio">Portfólio</h1>
+
+  <div class="cards-grid">
+    <article class="card">
+      <h3>Site sobre mim (hobbies e sonhos)
+      </h3>
+      <p>Pagina criada com HTML e CSS.</p>
+      <a class="btn-link" href="https://jonathandoom.github.io/TrabalhoFDS/" target="_blank" rel="noopener noreferrer">Ver projeto →</a>
+    </article>
+  </div>
+
+</section>
+
+      </main>
+
+<!-- Rodapé -->
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; <span id="year"></span> Jonathan Martins — Portfólio pessoal.</p>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+
+    </body>
+    </html>
